@@ -1,6 +1,9 @@
 ![Overview](https://i.imgur.com/H5uTjD2.png)
 
 The tool consist of 3 parts:
+- The agent
+- The injector
+- The UI
 
 ## Agent
 
