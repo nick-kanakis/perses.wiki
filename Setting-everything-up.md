@@ -15,7 +15,7 @@ install_perses.sh 0.9.0-jdk12 myApp
 ```
 
 ## Kubernetes
-If your application is running in a kubernetes cluster, you need to change your **service.yaml** to expose the chosen JMX port.
+If your application is running in a kubernetes cluster, you need also to change your **service.yaml** to expose the chosen JMX port.
 ```yaml
 spec:
   ports:
